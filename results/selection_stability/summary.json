@@ -1,0 +1,78 @@
+{
+  "seed": 44,
+  "replicates": 1000,
+  "validation_ba_tolerance": 0.01,
+  "strata": [
+    {
+      "sex": 1,
+      "y": 0,
+      "n": 1125
+    },
+    {
+      "sex": 1,
+      "y": 1,
+      "n": 984
+    },
+    {
+      "sex": 2,
+      "y": 0,
+      "n": 1220
+    },
+    {
+      "sex": 2,
+      "y": 1,
+      "n": 671
+    }
+  ],
+  "frozen_inputs_sha256": {
+    "candidates.csv": "e65e094b882ca7ae00de04d448cf4fba393a453ad2f8211ccff2e3f05075faa0",
+    "validation_predictions.csv": "377d60a7b7d5ec1a921e2bf8e19908824292a408c43234f60066d94158d3bbf2"
+  },
+  "baseline": {
+    "a": "M008",
+    "b": "M005",
+    "pool": [
+      "M005",
+      "M006",
+      "M007",
+      "M008",
+      "M009",
+      "M010",
+      "M011",
+      "M012"
+    ]
+  },
+  "events": {
+    "original_a": {
+      "n": 566,
+      "rate": 0.566
+    },
+    "original_b": {
+      "n": 92,
+      "rate": 0.092
+    },
+    "original_pair": {
+      "n": 43,
+      "rate": 0.043
+    },
+    "same_model_for_both_rules": {
+      "n": 146,
+      "rate": 0.146
+    }
+  },
+  "pool_size": {
+    "q1": 6.0,
+    "median": 7.0,
+    "q3": 8.0
+  },
+  "original_b_outcomes": {
+    "ineligible": 484,
+    "eligible_another_b_selected": 424,
+    "selected_b": 92
+  },
+  "original_b_selection_given_eligibility": {
+    "numerator": 92,
+    "denominator": 516,
+    "rate": 0.17829457364341086
+  }
+}

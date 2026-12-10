@@ -1,0 +1,3 @@
+# Store every file byte for byte. The analysis scripts verify SHA-256
+# checksums of the CSV inputs, so line endings must never be converted.
+* -text

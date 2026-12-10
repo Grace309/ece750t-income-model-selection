@@ -1,0 +1,22 @@
+# Python and environments
+__pycache__/
+.venv/
+
+# Downloaded Census archive
+.acs-cache/
+
+# Submitted separately to LEARN, not part of the supporting materials
+report/
+presentation/
+supporting-materials.zip
+
+# Large or platform-specific training artifacts; rerun run_study.py to recreate
+results/fitted.joblib
+results/heldout.csv
+results/trained.json
+
+# Output directories created by the README commands
+reproduced/
+rechecked*/
+fresh-audit/
+pair-check/

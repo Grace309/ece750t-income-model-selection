@@ -1,0 +1,29 @@
+{
+  "a": "M008",
+  "b": "M005",
+  "source_sha256": "6194ade52892ddb0e41903f7d3b49399842f08eeebd42e6b19ee8e417affbf79",
+  "split_sha256": "277e61202165ea5fafa411fdcbf27f199cd62895b9a92f03491205c8eee1d277",
+  "fitted_sha256": "54b8ee364424e01a2c805a7d46761fa163878b3889ce718bc46e579683bf7a9b",
+  "validation_n": 4000,
+  "validation_b_positive": 1625,
+  "validation_adjusted_a_positive": 1625,
+  "adjusted_a_threshold": 0.5933259437920172,
+  "threshold_rule": "Closest B positive count on validation, then closest to 0.5, then higher threshold; inclusive.",
+  "cohort": "All eligible people in the source archive with no original-sample household ID.",
+  "estimand": "1000 times net additional false negatives (B minus A) divided by total people in each sex group.",
+  "designs": [
+    "random",
+    "by_sex",
+    "disagreement"
+  ],
+  "budgets": [
+    100,
+    200,
+    500
+  ],
+  "replicates": 500,
+  "seed": 20261203,
+  "allocation": "Uniform people; equal sex quotas; same sex quotas proportional to the two disagreement directions within sex. Without replacement.",
+  "primary_comparison": "Sex-specific sampling RMSE at 200 labels; curves at 100, 200 and 500.",
+  "threshold_comparison": "A, adjusted A and B: positive rate, group TPR/FPR, absolute gaps, BA and pairwise disagreements on the same people."
+}

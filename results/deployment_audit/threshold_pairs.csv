@@ -1,0 +1,10 @@
+first,second,sex,people,positive_to_negative,negative_to_positive,disagreement,errors_corrected,errors_introduced,net_additional_errors
+a,b,all,155220,9898,1204,11102,5418,5684,266
+a,b,1,82119,5645,569,6214,2842,3372,530
+a,b,2,73101,4253,635,4888,2576,2312,-264
+a,adjusted_a,all,155220,8810,0,8810,4744,4066,-678
+a,adjusted_a,1,82119,4672,0,4672,2310,2362,52
+a,adjusted_a,2,73101,4138,0,4138,2434,1704,-730
+adjusted_a,b,all,155220,3851,3967,7818,3437,4381,944
+adjusted_a,b,1,82119,2301,1897,4198,1860,2338,478
+adjusted_a,b,2,73101,1550,2070,3620,1577,2043,466

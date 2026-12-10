@@ -1,0 +1,31 @@
+{
+  "pool": [
+    "M012",
+    "M011",
+    "M010",
+    "M009",
+    "M008",
+    "M007",
+    "M006",
+    "M005"
+  ],
+  "pair_order": "Higher configuration ID to lower ID once per unordered pair",
+  "directions": "Signed net increase in missed high earners per 1,000 members, second minus first",
+  "budget": 200,
+  "draws": 500,
+  "designs": [
+    "random",
+    "by_sex",
+    "disagreement"
+  ],
+  "seed": 20261203,
+  "gap_cut_points_per_1000": [
+    2,
+    5
+  ],
+  "band_summary": "Equally weighted mean of pair accuracies",
+  "tie_tolerance_per_1000": 1e-09,
+  "cohort_sha256": "a00848a88e5d9d90451af4fc4afcb390d90c7c96c8bce41006d3aea31198a9e1",
+  "small_cells": "If disagreements exhaust a group quota, check them all and fill with agreements",
+  "status": "Exploratory extension on the previously scored same-year California cohort"
+}

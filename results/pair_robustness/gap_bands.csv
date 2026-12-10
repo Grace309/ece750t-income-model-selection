@@ -1,0 +1,10 @@
+band,design,pairs,mean_correct,min_correct,max_correct
+2_to_under_5,by_sex,11,0.47654545454545455,0.462,0.502
+2_to_under_5,disagreement,11,0.88,0.766,0.95
+2_to_under_5,random,11,0.5330909090909091,0.5,0.578
+at_least_5,by_sex,8,0.5640000000000001,0.488,0.608
+at_least_5,disagreement,8,0.94425,0.888,0.99
+at_least_5,random,8,0.612,0.552,0.674
+under_2,by_sex,9,0.35888888888888887,0.19,0.442
+under_2,disagreement,9,0.6786666666666668,0.54,0.944
+under_2,random,9,0.4124444444444444,0.2,0.532

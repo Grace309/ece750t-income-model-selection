@@ -1,0 +1,12 @@
+{
+  "reference_b": "M005",
+  "test_records": 4000,
+  "validation_draws": 1000,
+  "zero_change_draws": 92,
+  "changed_predictions": {
+    "q1": 204.0,
+    "median": 210.0,
+    "q3": 311.0
+  },
+  "median_changed_fraction": 0.0525
+}

@@ -1,0 +1,34 @@
+{
+  "status": "Post hoc precision check on saved predictions; no model is refitted or reselected.",
+  "a": "M008",
+  "b": "M005",
+  "pool": [
+    "M005",
+    "M006",
+    "M007",
+    "M008",
+    "M009",
+    "M010",
+    "M011",
+    "M012"
+  ],
+  "reps": 1000,
+  "seed": 45,
+  "resampling": "With replacement within recorded sex among true positives; same draws for all models in a sample.",
+  "signed_gap": "Male-coded TPR minus female-coded TPR, as a fraction.",
+  "draw_order": "validation, test, cohort from one generator",
+  "positives": {
+    "validation": {
+      "positives_sex1": 984,
+      "positives_sex2": 671
+    },
+    "test": {
+      "positives_sex1": 985,
+      "positives_sex2": 671
+    },
+    "cohort": {
+      "positives_sex1": 38926,
+      "positives_sex2": 26011
+    }
+  }
+}

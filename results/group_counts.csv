@@ -1,0 +1,9 @@
+split,sex,y,n
+validation,1,0,1125
+validation,1,1,984
+validation,2,0,1220
+validation,2,1,671
+test,1,0,1125
+test,1,1,985
+test,2,0,1219
+test,2,1,671

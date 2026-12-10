@@ -1,0 +1,32 @@
+{
+  "source": "https://www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/csv_pca.zip",
+  "source_sha256": "6194ade52892ddb0e41903f7d3b49399842f08eeebd42e6b19ee8e417affbf79",
+  "source_member": "psam_p06.csv",
+  "raw_records": 378817,
+  "eligible_records": 195665,
+  "sample_size": 20000,
+  "seed": 42,
+  "numeric": [
+    "AGEP",
+    "WKHP"
+  ],
+  "categorical": [
+    "COW",
+    "SCHL",
+    "MAR",
+    "OCCP",
+    "POBP",
+    "RELP",
+    "RAC1P"
+  ],
+  "split_manifest_sha256": "277e61202165ea5fafa411fdcbf27f199cd62895b9a92f03491205c8eee1d277",
+  "python": "3.12.10",
+  "packages": {
+    "folktables": "0.0.12",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.3"
+  }
+}

@@ -1,0 +1,10 @@
+budget,design,draws,reference,male_higher,female_higher,ties,correct,correct_fraction
+100,random,500,male,281,193,26,281,0.562
+100,by_sex,500,male,260,125,115,260,0.52
+100,disagreement,500,male,474,26,0,474,0.948
+200,random,500,male,337,163,0,337,0.674
+200,by_sex,500,male,304,125,71,304,0.608
+200,disagreement,500,male,495,5,0,495,0.99
+500,random,500,male,380,120,0,380,0.76
+500,by_sex,500,male,375,89,36,375,0.75
+500,disagreement,500,male,500,0,0,500,1.0

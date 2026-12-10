@@ -1,0 +1,13 @@
+split,SEX,y,people
+test,1,0,1125
+test,1,1,985
+test,2,0,1219
+test,2,1,671
+train,1,0,3375
+train,1,1,2954
+train,2,0,3659
+train,2,1,2012
+validation,1,0,1125
+validation,1,1,984
+validation,2,0,1220
+validation,2,1,671
